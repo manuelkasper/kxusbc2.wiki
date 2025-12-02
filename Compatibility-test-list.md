@@ -1,0 +1,30 @@
+In the list below, the columns have the following meanings:
+
+* PD: KXUSBC2 was able to complete Power Delivery negotiation (ending with PS_RDY)
+* QC/HVDCP: For USB-A sources: KXUSBC2 was able to request a higher voltage (e.g. 9 or 12 V) using QC 2.0/3.0 (also referred to as HVDCP)
+* BC1.2: For USB-A or non-PD USB-C sources: KXUSBC2 was able to charge at 5 V / 1.5 A or more
+
+The KXUSBC2 performs QC/HVDCP negotiation only when acting as a sink. When acting as a source, it only does PD or BC1.2.
+
+## Sinks
+
+| Device | PD | QC/HVDCP | BC1.2 | Comments |
+|:----|:---:|:---:|:---:|:---|
+| iPhone 15 Pro | ✅ ||| Role swap OK
+| iPad Pro 12.9" 5th Gen | ✅ ||| Role swap OK
+| Samsung Galaxy S23 | ✅
+
+
+
+## Sources
+
+| Device | PD | QC/HVDCP | BC1.2 | Comments |
+|:----|:---:|:---:|:---:|:---|
+| Anker PowerPort III Nano| ✅
+| Anker 521 (Nano Pro) | ✅
+| Apple 61 W USB-C adapter (A1718) | ✅
+| Joyroom JR-CL21 | ✅ | ✅ || Car adapter with USB-A and C
+| Nitecore Summit 20000 | ✅ | ✅
+| Nitecore NB10000 | ❌ | ❌ | ✅ | Power bank has buggy firmware, see https://github.com/manuelkasper/kxusbc2/issues/23
+| Promate PowerDrive 230 | ✅ | ✅ || Car adapter with USB-A and C
+| sbs TECRTCUSBQCH3 | ❌ | ✅ || Car adapter with USB-A and C, no PD negotiation, also not with other sinks like iPhone

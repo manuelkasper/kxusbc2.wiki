@@ -1,3 +1,5 @@
+Feel free to edit this list and add your test results.
+
 In the list below, the columns have the following meanings:
 
 * PD: KXUSBC2 was able to complete Power Delivery negotiation (ending with PS_RDY)

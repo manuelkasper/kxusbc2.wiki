@@ -15,7 +15,7 @@ The KXUSBC2 performs QC/HVDCP negotiation only when acting as a sink. When actin
 | iPhone 15 Pro | ✅ ||| Role swap OK
 | iPad Pro 12.9" 5th Gen | ✅ ||| Role swap OK
 | Samsung Galaxy S23 | ✅
-
+| Witrn 12 V PD trigger cable | ✅ ||| doesn't reply to GetSinkCaps
 
 
 ## Sources

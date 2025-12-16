@@ -14,7 +14,7 @@
 
 ![IMG_6811](https://github.com/user-attachments/assets/279e27ab-97e0-4357-8ce9-0a8758460cd0)
 
-4. Cut off the protruding “lens” of the polycarbonate light pipe to get a flat surface that will sit flush against the rear of the KX2's case (unfortunately the case cutout does not match the placement of the lens; I'm still looking for a better solution for rev3). Carefully press the light pipe into the holes on the bottom side of the PCB.
+4. Cut off the protruding “lens” of the polycarbonate light pipe to get a flat surface that will sit flush against the rear of the KX2's case (unfortunately the case cutout does not match the placement of the lens; I'm still looking for a better solution for rev3 [Issue #41](https://github.com/manuelkasper/kxusbc2/issues/41)). Carefully press the light pipe into the holes on the bottom side of the PCB.
 
 5. As the clearance between the back cover and the PCB is very small, it is highly recommended to apply some insulating tape (Kapton preferred) to the area around the charger IC (U1), but not the IC itself (see photo), to prevent an accidental short-circuit to the case when installing the back cover.
 

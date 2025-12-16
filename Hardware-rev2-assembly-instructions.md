@@ -14,7 +14,14 @@
 
 4. Carefully press the clear polycarbonate light pipe into the holes on the bottom side of the PCB.
 
-5. Kapton tape, heat conductive pad
+5. As the clearance between the back cover and the PCB is very small, it is highly recommended to apply some insulating tape (Kapton preferred) to the area around the charger IC (U1), but not the IC itself (see photo).
+
+![IMG_6834](https://github.com/user-attachments/assets/b8cdb695-3a98-4243-b1c2-791188abf4cf)
+
+6. Place the thermal pad on U1, shifted slightly to the right so as not to collide with the protrusion on the back cover (see photo). Remove the backing foil from the thermal pad before using.
+
+![IMG_6835](https://github.com/user-attachments/assets/77d91eeb-9877-44f3-a4b2-688e7e71b661)
+
 
 
 ## Preparing the KX2
@@ -30,8 +37,11 @@ If you already have a KXIBC2 that was installed using the method used at the Ele
 
 1. Remove the original side panel (4 screws). Take note of the two different screw types. The longer, thinner type is used to fasten the KXUSBC2, and the shorter wider ones attach the side panel to the chassis.
 2. Remove KXIBC2/KXIO2, if present.
-3. Connect 
-4. Plug KXUSBC2 into the pin headers (there is no socket for the second header, as it is unused, like on the KXIBC2). Bend the case slightly outwards to let the light pipe pass into the hole.
+3. Connect the E and B wires to the respective pin sockets, and cover them with the clear insulating tubing. On the E pad, this is optional, as the socket could only short to the DC jack, to which it is connected anyway.
+
+![IMG_6836](https://github.com/user-attachments/assets/5b452fc6-c2eb-4a58-9d37-7599e36db184)
+
+4. Plug KXUSBC2 into the pin headers (there is no socket for the second header, as it is unused, like on the KXIBC2).
 5. Cut a 10 x 6 mm piece of the thermal pad, and place it on top of U1 (the charger IC), shifted slightly to the right so as not to collide with the protrusion on the KX2's back cover (temporarily put the back cover on to see).
 6. Attach the replacement side panel. For the screw next to the USB-C port, use the longer one included with the KXUSBC2 kit. Fasten all screws (do not overtighten).
 7. Put a nylon washer and nut on the end of the screw next to the USB-C port, and tighten. This serves to take the load off the copper layer if a USB-C connector is pushed very hard into the socket.

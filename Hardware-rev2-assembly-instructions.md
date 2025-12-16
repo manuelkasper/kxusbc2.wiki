@@ -73,4 +73,4 @@ UPDI pins are marked; they are slightly staggered so that a 1x3 header can be st
 
 Debug port: runs at 115200 baud, 3.3 V levels.
 
-Debug builds consume around 1 mA standby current, release builds around 100 µA.
+Debug builds consume around 1 mA standby current, release builds around 60 µA.

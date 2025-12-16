@@ -54,9 +54,23 @@ The coating on those parts of the replacement side panel that make contact with 
 
 ![IMG_6813](https://github.com/user-attachments/assets/8c4b7d69-a665-4516-8b60-1fd9f8941adb)
 
-## Using the KXUSBC2
+## Basic testing
 
-The user
+* The KXUSBC2 will sink and source power as a DRP by default. When the battery is connected, you should be able to charge from an external USB-C source, or charge a USB-C sink, at up to 30 W (output voltages enabled: 5, 9, 12 and 15 V).
+* PD capable supplies/sinks should start charging almost immediately. If a non-PD source is connected (e.g. old/dumb 5 V USB adapter), charging will begin after a 5 second PD negotiation timeout. If the source or cable is QC but not PD capable, the charger ID will attempt to request 9 or 12 V through QC after a few seconds.
+* Connecting a 5-15 VDC source to the KX2’s external DC jack should also trigger charging (at up to 3 A by default).
+* Battery charging current is limited to 3 A by default, 12.6 V max. voltage.
+* The charger IC monitors the voltage drop on VBUS between no-load and full load condition, and reduces the current if the drop is too high, so high impedance cables/connections will result in reduced current.
+* Enable the “KXIBC2” option in the KX2 settings menu for RTC and VBAT display.
+* The RTC should also work, set time via KX2 menu as usual. Will reset to 00:00:00 when the battery is disconnected.
+* Battery voltage should be displayed in the VFO B display on the KX2 as well, usually about 0.3 V higher than the power supply voltage displayed, due to the KX2’s Schottky diode drop.
+* LED behavior is described here: https://github.com/manuelkasper/kxusbc2/tree/main/firmware#led-indications
 
-## Firmware flashing
 
+## Programming/debugging
+
+UPDI pins are marked; they are slightly staggered so that a 1x3 header can be stuck in without soldering. It's OK to inject external 3.3 V from the programmer into the board via the header if it is otherwise unpowered.
+
+Debug port: runs at 115200 baud, 3.3 V levels.
+
+Debug builds consume around 1 mA standby current, release builds around 100 µA.

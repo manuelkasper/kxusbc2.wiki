@@ -24,7 +24,7 @@
 
 ## Preparing the KX2
 
-If you already have a KXIBC2 that was installed using the method used at the Elecraft factory (with pins/sockets), then you can skip this section and simply remove the KXIBC2. Otherwise, perform the following steps (see also the KXIBC2 installation guide, as the procedure is the same):
+If you already have a KXIBC2 that was installed using the method used at the Elecraft factory (with pins/sockets), then you can skip this section and simply remove the KXIBC2. Otherwise, perform the following steps (see also the [KXIBC2 installation guide](https://ftp.elecraft.com/KX2/Manuals%20Downloads/E740370-B5,%20KXIBC2%20manual.pdf), as the procedure is the same):
 
 1. Solder the long, slim gold pins to the E and B pads of the KX2 RF PCB. The E pad may be filled with solder, making this a bit difficult. Pre-heating with hot air and then using solder wick helps. I removed the RF PCB on mine to solder the pins properly on the bottom, but it can also be done in place on the top side.
 

@@ -31,6 +31,11 @@ If you already have a KXIBC2 that was installed using the method used at the Ele
 ![rf_pcb_jacks](https://github.com/user-attachments/assets/50ca8be9-c5ad-4dc2-b7a5-7ce7da42dbd7)
 
 
+## Preparing the replacement side panel
+
+The coating on those parts of the replacement side panel that make contact with metal parts of the KX2’s chassis should be stripped (Dremel etc.) for better grounding – like on the original side panel. Probably also a good idea to do the area around the holes for the screws that go into the KXUSBC2, as that will improve the ground connection significantly (otherwise there’s only one ground pin on the headers at the bottom). You can probably get away without it, but... 🙈
+
+
 ## Installation in KX2
 
 1. Remove the original side panel (4 screws). Take note of the two different screw types. The longer, thinner type is used to fasten the KXUSBC2, and the shorter wider ones attach the side panel to the chassis.
@@ -48,3 +53,10 @@ If you already have a KXIBC2 that was installed using the method used at the Ele
 7. Put a nylon washer and nut on the end of the screw next to the USB-C port, and tighten. This serves to take the load off the copper layer if a USB-C connector is pushed very hard into the socket.
 
 ![IMG_6813](https://github.com/user-attachments/assets/8c4b7d69-a665-4516-8b60-1fd9f8941adb)
+
+## Using the KXUSBC2
+
+The user
+
+## Firmware flashing
+

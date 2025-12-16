@@ -57,7 +57,7 @@ The coating on those parts of the replacement side panel that make contact with 
 ## Basic testing
 
 * The KXUSBC2 will sink and source power as a DRP by default. When the battery is connected, you should be able to charge from an external USB-C source, or charge a USB-C sink, at up to 30 W (output voltages enabled: 5, 9, 12 and 15 V).
-* PD capable sources/sinks should start charging almost immediately. If a non-PD source is connected (e.g. old/dumb 5 V USB adapter), charging will begin after a 5 second PD negotiation timeout. If the source or cable is QC but not PD capable, the charger ID will attempt to request 9 or 12 V through QC after a few seconds.
+* PD capable sources/sinks should start charging almost immediately. If a non-PD source is connected (e.g. old/dumb 5 V USB adapter), charging will begin after a 5 second PD negotiation timeout. If the source or cable is QC but not PD capable, the charger IC will attempt to request 9 or 12 V through QC after a few seconds.
 * Connecting a 5-15 VDC source to the KX2’s external DC jack should also trigger charging (at up to 3 A by default).
 * Battery charging current is limited to 3 A by default, 12.6 V max. voltage.
 * The charger IC monitors the voltage drop on VBUS between no-load and full load condition, and reduces the current if the drop is too high, so high impedance cables/connections will result in reduced current.

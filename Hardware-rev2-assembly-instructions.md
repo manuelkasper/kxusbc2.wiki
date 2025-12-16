@@ -43,6 +43,7 @@ If you already have a KXIBC2 that was installed using the method used at the Ele
 5. Place the thermal pad on U1, shifted slightly to the right so as not to collide with the protrusion on the back cover (see photo). Remove the backing foil from the thermal pad before using.
 
 ![IMG_6835](https://github.com/user-attachments/assets/77d91eeb-9877-44f3-a4b2-688e7e71b661)
+
 6. Attach the replacement side panel. For the screw next to the USB-C port, use the longer one included with the KXUSBC2 kit. Fasten all screws (do not overtighten).
 7. Put a nylon washer and nut on the end of the screw next to the USB-C port, and tighten. This serves to take the load off the copper layer if a USB-C connector is pushed very hard into the socket.
 

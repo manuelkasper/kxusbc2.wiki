@@ -1,0 +1,37 @@
+# KXUSBC2 rev2 assembly instructions
+
+1. Solder the three pin receptacles along the bottom edge of the PCB, taking care not to touch any of the SMD components nearby with the soldering iron.
+
+2. Solder the metal standoffs (watch out: they are soldered on the top side!). This is easiest if you place a standoff in the hole, then pre-heat the standoff along with the PCB area around it with hot air for around 30 seconds at 200 °C. If you then touch your soldering iron against the side of the standoff, you should be able to easily apply solder around the standoff. Make sure everything is liquid at once, then remove the soldering iron, and the standoff should center and lower itself into the hole on its own before the solder becomes solid again.
+
+3. Solder gold pins (those with the wider shoulder) to short pieces of red and white silicone wire. Then solder the wires to the E and B pads on the KXUSBC2 PCB. The wires enter the PCB on the bottom side and are soldered on the top side. The following lengths from the PCB to the tip of the gold pin are ideal:
+
+   * B (red): 40 mm
+   * E (white): 28 mm
+![pcb_top](https://github.com/user-attachments/assets/73306bdd-291f-4176-a98e-0d161c4ca7da)
+
+![IMG_6811](https://github.com/user-attachments/assets/279e27ab-97e0-4357-8ce9-0a8758460cd0)
+
+4. Carefully press the clear polycarbonate light pipe into the holes on the bottom side of the PCB.
+
+5. Kapton tape, heat conductive pad
+
+
+## Preparing the KX2
+
+If you already have a KXIBC2 that was installed using the method used at the Elecraft factory (with pins/sockets), then you can skip this section and simply remove the KXIBC2. Otherwise, perform the following steps (see also the KXIBC2 installation guide, as the procedure is the same):
+
+1. Solder the long, slim gold pins to the E and B pads of the KX2 RF PCB. The E pad may be filled with solder, making this a bit difficult. Pre-heating with hot air and then using solder wick helps.
+
+
+## Installation in KX2
+
+1. Remove the original side panel (4 screws). Take note of the two different screw types. The longer, thinner type is used to fasten the KXUSBC2, and the shorter wider ones attach the side panel to the chassis.
+2. Remove KXIBC2/KXIO2, if present.
+3. Connect 
+4. Plug KXUSBC2 into the pin headers (there is no socket for the second header, as it is unused, like on the KXIBC2). Bend the case slightly outwards to let the light pipe pass into the hole.
+5. Cut a 10 x 6 mm piece of the thermal pad, and place it on top of U1 (the charger IC), shifted slightly to the right so as not to collide with the protrusion on the KX2's back cover (temporarily put the back cover on to see).
+6. Attach the replacement side panel. For the screw next to the USB-C port, use the longer one included with the KXUSBC2 kit. Fasten all screws (do not overtighten).
+7. Put a nylon washer and nut on the end of the screw next to the USB-C port, and tighten. This serves to take the load off the copper layer if a USB-C connector is pushed very hard into the socket.
+
+![IMG_6813](https://github.com/user-attachments/assets/8c4b7d69-a665-4516-8b60-1fd9f8941adb)

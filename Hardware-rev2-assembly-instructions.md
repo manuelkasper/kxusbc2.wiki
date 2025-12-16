@@ -8,8 +8,8 @@
 
 3. Solder gold pins (those with the wider shoulder) to short pieces of red and white silicone wire. Then solder the wires to the E and B pads on the KXUSBC2 PCB. The wires enter the PCB on the bottom side and are soldered on the top side. The following lengths from the PCB to the tip of the gold pin are ideal:
 
-   * B (red): 40 mm
    * E (white): 28 mm
+   * B (red): 40 mm
 ![pcb_top](https://github.com/user-attachments/assets/73306bdd-291f-4176-a98e-0d161c4ca7da)
 
 ![IMG_6811](https://github.com/user-attachments/assets/279e27ab-97e0-4357-8ce9-0a8758460cd0)

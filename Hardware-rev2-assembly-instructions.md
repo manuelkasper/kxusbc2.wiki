@@ -50,7 +50,7 @@ The coating on those parts of the replacement side panel that make contact with 
 ![IMG_6835](https://github.com/user-attachments/assets/77d91eeb-9877-44f3-a4b2-688e7e71b661)
 
 6. Attach the replacement side panel. For the screw next to the USB-C port, use the longer one included with the KXUSBC2 kit. Fasten all screws (do not overtighten).
-7. Put a nylon washer and nut on the end of the screw next to the USB-C port, and tighten. This serves to take the load off the copper layer if a USB-C connector is pushed very hard into the socket.
+7. Put a nylon washer and nut on the end of the screw next to the USB-C port, and tighten. This serves to take the load off the copper layer if a USB-C connector is pushed very hard into the socket. rev3 will have a solder pad for the standoff on the bottom as well, which, although not the way these standoffs are intended to be used, should remove the need for the washer/nut.
 
 ![IMG_6813](https://github.com/user-attachments/assets/8c4b7d69-a665-4516-8b60-1fd9f8941adb)
 

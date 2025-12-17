@@ -30,3 +30,4 @@ The KXUSBC2 performs QC/HVDCP negotiation only when acting as a sink. When actin
 | Nitecore NB10000 | ❌ | ❌ | ✅ | Power bank has buggy firmware, see https://github.com/manuelkasper/kxusbc2/issues/23
 | Promate PowerDrive 230 | ✅ | ✅ || Car adapter with USB-A and C
 | sbs TECRTCUSBQCH3 | ❌ | ✅ || Car adapter with USB-A and C, no PD negotiation, also not with other sinks like iPhone
+| VW ID.Buzz | ✅ ||| USB-C sockets in car

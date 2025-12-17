@@ -5,12 +5,12 @@
 1. Solder the three pin receptacles, taking care not to touch any of the SMD components nearby with the soldering iron (the TVS diode next to J1 will be moved in rev3).
 
 2. Solder the metal standoffs (watch out: they are soldered on the top side!). This is easiest if you place a standoff in the hole, then pre-heat the standoff along with the PCB area around it with hot air for 30 seconds at 200 °C. If you then touch your soldering iron against the side of the standoff, you should be able to easily apply solder around the standoff. Make sure everything is liquid at the same time, then remove the soldering iron, and the standoff should center and lower itself into the hole on its own before the solder becomes solid again.
+![pcb_top](https://github.com/user-attachments/assets/73306bdd-291f-4176-a98e-0d161c4ca7da)
 
 3. Solder gold pins (those with the wider shoulder) to short pieces of red and white silicone wire. Then solder the wires to the E and B pads on the KXUSBC2 PCB. The wires enter the PCB on the bottom side and are soldered on the top side. The following lengths from the PCB to the tip of the gold pin are ideal:
 
    * E (white): 28 mm
    * B (red): 40 mm
-![pcb_top](https://github.com/user-attachments/assets/73306bdd-291f-4176-a98e-0d161c4ca7da)
 
 ![IMG_6811](https://github.com/user-attachments/assets/279e27ab-97e0-4357-8ce9-0a8758460cd0)
 

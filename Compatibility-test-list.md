@@ -31,4 +31,5 @@ The KXUSBC2 performs QC/HVDCP negotiation only when acting as a sink. When actin
 | Promate PowerDrive 230 | ✅ | ✅ || Car adapter with USB-A and C
 | sbs TECRTCUSBQCH3 | ❌ | ✅ || Car adapter with USB-A and C, no PD negotiation, also not with other sinks like iPhone
 | VW ID.Buzz | ✅ ||| USB-C sockets in car
-| Google Pixel 9 G70KK 30W  | ✅ | ✅
+| Google power adaptor G70KK 30W  | ✅ | ✅
+| Samsung Travel adaptor EPTA800 25W  | ✅ | ✅

@@ -33,3 +33,4 @@ The KXUSBC2 performs QC/HVDCP negotiation only when acting as a sink. When actin
 | VW ID.Buzz | ✅ ||| USB-C sockets in car
 | Google power adaptor G70KK 30W  | ✅ | ✅
 | Samsung Travel adaptor EPTA800 25W  | ✅ | ✅
+| Sony Charger UCH12 16W  | ✅ | ✅

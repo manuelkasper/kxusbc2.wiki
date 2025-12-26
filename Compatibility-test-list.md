@@ -34,7 +34,7 @@ The KXUSBC2 performs QC/HVDCP negotiation only when acting as a sink. When actin
 | Google power adaptor G70KK 30W  | ✅ | ✅
 | Samsung Travel adaptor EPTA800 25W  | ✅ | ✅
 | Sony Charger UCH12 16W  | ✅ 
-| Adria Campervan USBC+PD | ✅ | ✅ || Plate with USB-A and C
+| Adria Campervan USB-C+PD | ✅ | ✅ || Plate with USB-A and C
 | Fiat Ducato 2025 | ✅ ||| USB-C sockets in van
 
 

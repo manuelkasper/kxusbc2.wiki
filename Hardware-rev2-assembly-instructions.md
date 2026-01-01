@@ -69,7 +69,7 @@ The coating on those parts of the replacement side panel that make contact with 
 
 ## Programming/debugging
 
-UPDI pins are marked; they are slightly staggered so that a 1x3 header can be stuck in without soldering. It's OK to inject external 3.3 V from the programmer into the board via the header if it is otherwise unpowered.
+UPDI pins are marked; they are slightly staggered so that a 1x3 header can be stuck in without soldering. It's OK to inject external 3.3 V from the programmer into the board via the header if it is otherwise unpowered. Note that the firmware will not boot in this case (LED will flash red), as the BQ25792 will be unpowered.
 
 Debug port: runs at 115200 baud, 3.3 V levels.
 

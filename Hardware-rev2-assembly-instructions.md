@@ -35,6 +35,8 @@ If you already have a KXIBC2 that was installed using the method used at the Ele
 
 The coating on those parts of the replacement side panel that make contact with metal parts of the KX2’s chassis should be stripped (Dremel etc.) for better grounding – like on the original side panel. Probably also a good idea to do the area around the holes for the screws that go into the KXUSBC2, as that will improve the ground connection significantly (otherwise there’s only one ground pin on the headers at the bottom). You can probably get away without it, but... 🙈
 
+![IMG_7004](https://github.com/user-attachments/assets/bc6a49d4-2e15-49bf-a472-646d13856df1)
+
 
 ## Installation in KX2
 

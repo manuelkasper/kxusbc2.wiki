@@ -39,5 +39,5 @@ The KXUSBC2 performs QC/HVDCP negotiation only when acting as a sink. When actin
 | Sony Charger UCH12 16W  | ✅ 
 | Adria Campervan USB-C+PD | ✅ | ✅ || Plate with USB-A and C
 | Fiat Ducato 2025 | ✅ ||| USB-C sockets in van
-
+| Goal Zero Yeti 1500X | ✅ | ✅ || 15 V from PD port, 12 V from QC port. No role swap.
 
